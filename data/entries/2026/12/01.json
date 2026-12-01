@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-01",
+  "timezone": "America/Los_Angeles",
+  "breakfast": {
+    "mealName": "4 fried eggs over easy, 1/2 slice homemade sourdough (half whole wheat, half AP flour)",
+    "calories": 426,
+    "fat": 27.7,
+    "protein": 27.5,
+    "carbohydrates": 14.0,
+    "fiber": 1.2
+  },
+  "lunch": {
+    "mealName": "",
+    "calories": 0,
+    "fat": 0,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fiber": 0
+  },
+  "dinner": {
+    "mealName": "",
+    "calories": 0,
+    "fat": 0,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fiber": 0
+  },
+  "snacks": [],
+  "exercise": [],
+  "exerciseTotal": {
+    "caloriesBurned": 0
+  },
+  "updatedAt": "2026-12-01T07:16:10-08:00",
+  "dailyTotal": {
+    "calories": 426,
+    "fat": 27.7,
+    "protein": 27.5,
+    "carbohydrates": 14.0,
+    "fiber": 1.2
+  },
+  "waterOz": 0
+}
