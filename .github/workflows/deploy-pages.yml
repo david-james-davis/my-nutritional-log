@@ -12,16 +12,18 @@ permissions:
   pages: write
   id-token: write
 
+# One deployment at a time. Do not cancel in-progress runs — finishing the
+# current production deploy is safer than interrupting it for a newer push.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
+  # Build and upload must finish in their own job so the github-pages artifact
+  # is visible via the Actions API before deploy-pages looks it up.
+  # Same-job upload+deploy races intermittently with "Found 0 artifact(s)".
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -38,6 +40,13 @@ jobs:
         with:
           path: site/
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
