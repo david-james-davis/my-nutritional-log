@@ -10,12 +10,12 @@
     "fiber": 1.2
   },
   "lunch": {
-    "mealName": "3 slices Inked Keto bread",
-    "calories": 90,
-    "fat": 3.0,
-    "protein": 12.0,
-    "carbohydrates": 33.0,
-    "fiber": 30.0
+    "mealName": "3 slices Inked Keto bread, 4 slices deli ham, 1 tbsp Primal Kitchen avocado oil mayo",
+    "calories": 374,
+    "fat": 23.9,
+    "protein": 30.6,
+    "carbohydrates": 37.1,
+    "fiber": 31.5
   },
   "dinner": {
     "mealName": "",
@@ -39,13 +39,13 @@
   "exerciseTotal": {
     "caloriesBurned": 0
   },
-  "updatedAt": "2026-12-08T11:03:36-08:00",
+  "updatedAt": "2026-12-08T11:03:58-08:00",
   "dailyTotal": {
-    "calories": 632,
-    "fat": 31.1,
-    "protein": 40.1,
-    "carbohydrates": 77.8,
-    "fiber": 36.6
+    "calories": 916,
+    "fat": 52.0,
+    "protein": 58.7,
+    "carbohydrates": 81.9,
+    "fiber": 38.1
   },
   "waterOz": 0
 }
