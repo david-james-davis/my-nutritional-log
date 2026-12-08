@@ -25,18 +25,27 @@
     "carbohydrates": 0,
     "fiber": 0
   },
-  "snacks": [],
+  "snacks": [
+    {
+      "mealName": "1 large Fuji apple",
+      "calories": 116,
+      "fat": 0.4,
+      "protein": 0.6,
+      "carbohydrates": 30.8,
+      "fiber": 5.4
+    }
+  ],
   "exercise": [],
   "exerciseTotal": {
     "caloriesBurned": 0
   },
-  "updatedAt": "2026-12-08T11:02:30-08:00",
+  "updatedAt": "2026-12-08T11:02:33-08:00",
   "dailyTotal": {
-    "calories": 426,
-    "fat": 27.7,
-    "protein": 27.5,
-    "carbohydrates": 14.0,
-    "fiber": 1.2
+    "calories": 542,
+    "fat": 28.1,
+    "protein": 28.1,
+    "carbohydrates": 44.8,
+    "fiber": 6.6
   },
   "waterOz": 0
 }
