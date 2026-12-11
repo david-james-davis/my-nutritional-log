@@ -33,6 +33,14 @@
       "protein": 1.0,
       "carbohydrates": 50.2,
       "fiber": 8.8
+    },
+    {
+      "mealName": "Protein shake: 1 scoop Levels Grass Fed Whey Vanilla Bean (water)",
+      "calories": 130,
+      "fat": 2.5,
+      "protein": 24.0,
+      "carbohydrates": 3.0,
+      "fiber": 0.0
     }
   ],
   "exercise": [
@@ -45,12 +53,12 @@
   "exerciseTotal": {
     "caloriesBurned": 474
   },
-  "updatedAt": "2026-12-10T17:45:30-08:00",
+  "updatedAt": "2026-12-10T17:46:42-08:00",
   "dailyTotal": {
-    "calories": 1756,
-    "fat": 81.5,
-    "protein": 132.8,
-    "carbohydrates": 137.0,
+    "calories": 1886,
+    "fat": 84.0,
+    "protein": 156.8,
+    "carbohydrates": 140.0,
     "fiber": 36.8
   },
   "waterOz": 0
