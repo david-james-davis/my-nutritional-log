@@ -2,12 +2,12 @@
   "date": "2026-12-10",
   "timezone": "America/Los_Angeles",
   "breakfast": {
-    "mealName": "",
-    "calories": 0,
-    "fat": 0,
-    "protein": 0,
-    "carbohydrates": 0,
-    "fiber": 0
+    "mealName": "4 fried eggs, 1/2 slice homemade sourdough (half whole wheat, half AP flour)",
+    "calories": 426,
+    "fat": 27.7,
+    "protein": 27.5,
+    "carbohydrates": 14.0,
+    "fiber": 1.2
   },
   "lunch": {
     "mealName": "2 slices Hero Classic White bread, 2 Sabatino's Organic Fire Roasted Garlic & Herb chicken sausages, 1 tbsp Primal Kitchen avocado oil mayo",
@@ -39,13 +39,13 @@
   "exerciseTotal": {
     "caloriesBurned": 0
   },
-  "updatedAt": "2026-12-10T17:43:49-08:00",
+  "updatedAt": "2026-12-10T17:44:58-08:00",
   "dailyTotal": {
-    "calories": 1330,
-    "fat": 53.8,
-    "protein": 105.3,
-    "carbohydrates": 123.0,
-    "fiber": 35.6
+    "calories": 1756,
+    "fat": 81.5,
+    "protein": 132.8,
+    "carbohydrates": 137.0,
+    "fiber": 36.8
   },
   "waterOz": 0
 }
