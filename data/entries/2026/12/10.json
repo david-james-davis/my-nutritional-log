@@ -25,18 +25,27 @@
     "carbohydrates": 46.8,
     "fiber": 4.8
   },
-  "snacks": [],
+  "snacks": [
+    {
+      "mealName": "2 medium Fuji apples",
+      "calories": 190,
+      "fat": 0.6,
+      "protein": 1.0,
+      "carbohydrates": 50.2,
+      "fiber": 8.8
+    }
+  ],
   "exercise": [],
   "exerciseTotal": {
     "caloriesBurned": 0
   },
-  "updatedAt": "2026-12-10T17:42:04-08:00",
+  "updatedAt": "2026-12-10T17:42:50-08:00",
   "dailyTotal": {
-    "calories": 630,
-    "fat": 20.2,
-    "protein": 62.3,
-    "carbohydrates": 46.8,
-    "fiber": 4.8
+    "calories": 820,
+    "fat": 20.8,
+    "protein": 63.3,
+    "carbohydrates": 97.0,
+    "fiber": 13.6
   },
   "waterOz": 0
 }
