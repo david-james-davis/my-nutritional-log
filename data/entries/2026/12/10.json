@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-10",
+  "timezone": "America/Los_Angeles",
+  "breakfast": {
+    "mealName": "",
+    "calories": 0,
+    "fat": 0,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fiber": 0
+  },
+  "lunch": {
+    "mealName": "",
+    "calories": 0,
+    "fat": 0,
+    "protein": 0,
+    "carbohydrates": 0,
+    "fiber": 0
+  },
+  "dinner": {
+    "mealName": "1 chicken breast cooked in 1 tbsp olive oil, 1 medium russet potato, 1/2 cup homemade yogurt sauce",
+    "calories": 630,
+    "fat": 20.2,
+    "protein": 62.3,
+    "carbohydrates": 46.8,
+    "fiber": 4.8
+  },
+  "snacks": [],
+  "exercise": [],
+  "exerciseTotal": {
+    "caloriesBurned": 0
+  },
+  "updatedAt": "2026-12-10T17:42:04-08:00",
+  "dailyTotal": {
+    "calories": 630,
+    "fat": 20.2,
+    "protein": 62.3,
+    "carbohydrates": 46.8,
+    "fiber": 4.8
+  },
+  "waterOz": 0
+}
